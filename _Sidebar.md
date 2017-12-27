@@ -1,6 +1,6 @@
 [Home](https://github.com/zhamri/MyClass-Solid/wiki)
 ---
-__SOLID Principles__
+__SOLID Design Principles__
 1. Single Responsibility
 1. Open/closed
 1. Liskov Substitution
