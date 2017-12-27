@@ -8,5 +8,5 @@ __SOLID Principles__
 1. Dependency Inversion
 
 ---
-* References
+* [References](https://github.com/zhamri/MyClass-Solid/wiki/References)
 * YouTube
