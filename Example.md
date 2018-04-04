@@ -2,7 +2,7 @@
 ### Strategy.java
 ```java
 public interface Strategy {
-	public void operation(int num1, int num2);
+	public double operation(int num1, int num2);
 }
 ```
 
